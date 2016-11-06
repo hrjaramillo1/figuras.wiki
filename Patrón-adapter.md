@@ -43,12 +43,20 @@ El patrón de diseño Adapter establece una capa intermedia que permita comunica
 ## Bibliografía
 
 http://arantxa.ii.uam.es/~eguerra/docencia/0708/02%20Adapter.pdf 
+
 http://arantxa.ii.uam.es/~eguerra/docencia/0809/03%20Adapter.pdf 
+
 http://java-white-box.blogspot.com/2014/10/patrones-de-diseno-patron-adapter.html 
+
 http://rootear.com/desarrollo/patron-adapter 
+
 http://informaticapc.com/patrones-de-diseno/adapter.php 
+
 http://migranitodejava.blogspot.com.es/2011/06/adapter.html 
+
 http://www.genbetadev.com/metodologias-de-programacion/patrones-de-diseno-adapter 
+
 http://codejavu.blogspot.com/2013/08/ejemplo-patron-adapter.html 
+
 https://es.wikipedia.org/wiki/Adapter_(patr%C3%B3n_de_dise%C3%B1o) 
 
